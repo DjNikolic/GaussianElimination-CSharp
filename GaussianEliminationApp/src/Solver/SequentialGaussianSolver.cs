@@ -11,7 +11,6 @@ namespace GaussianElimination.Solver
                 CalculateEliminationFactor(matrix, results, curRow);
                 for (int curCol = curRow + 1; curCol < matrix.Length; curCol++)
                     UpdateRow(matrix, results, curCol, curRow);
-                // ovde moze ispis za svaki 1000 red - mozda kasnije
             }
         }
     }

@@ -3,6 +3,7 @@ namespace GaussianElimination.Generator
     public class MatrixGenerator
     {
         private readonly Random _random = new Random();
+
         public double[][] GenerateMatrix(int n)
         {
             double[][] matrix = new double[n][];

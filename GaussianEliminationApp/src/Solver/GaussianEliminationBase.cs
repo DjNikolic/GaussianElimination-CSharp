@@ -1,14 +1,13 @@
-using System.Numerics;
-
 namespace GaussianElimination.Solver
 {
     public abstract class GaussianEliminationBase : ILinearEquasionSolver
     {
-        public void Solve(double[][] matrix, double[] results, out double[] variables)
+        public double[] Solve(double[][] matrix, double[] results)
         {
-            variables = new double[results.Length];
+            double[] variables = new double[results.Length];
             ForwardElimination(matrix, results);
             BackSubstitution(matrix, results, variables);
+            return variables;
         }
         protected abstract void ForwardElimination(double[][] matrix, double[] results);
         protected int LocatePivot(double[][] matrix, int rowCol)
